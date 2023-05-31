@@ -1,5 +1,3 @@
 Start contributing cause it's rightly said ~
 
-` Alone, we can do so little; together, we can do so much. ~ Helen Keller `
-
-***
+_ Alone, we can do so little; together, we can do so much._ ~ Helen Keller. 
